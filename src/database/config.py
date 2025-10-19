@@ -20,7 +20,4 @@ def get_db():
 
 
 def initDB():
-    from src.models .sesions import SessionDB
-    from src.models.users import User
-
     Base.metadata.create_all(bind=engine)
