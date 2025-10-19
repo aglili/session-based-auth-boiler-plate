@@ -1,0 +1,17 @@
+# Directories or files to include/exclude
+src = ["src"]
+exclude = ["venv", ".venv"]
+
+# Set line length and target Python version
+line-length = 88
+target-version = "py313"
+
+# Enable/disable rules
+lint.select = ["E", "F", "I"]  # E/F = pycodestyle/flake8 errors, I = import sorting
+lint.ignore = ["E501"]         # Ignore long-line warnings (optional)
+
+# Format settings
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
